@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/css/cadastrostyle.css">
+</head>
+<body>
+
+    
+    <div class="auth-overlay">
+        
+        
+        <div class="auth-card">
+            
+            
+            <div class="auth-logo">
+                <img src="/img/logo.png" alt="Alquimia do Grão">
+            </div>
+
+            <!-- Formulário pro login -->
+            <div id="login-form" class="form-container active">
+                <form id="form-login-action">
+                    <div class="input-group">
+                        <input type="email" id="login-email" placeholder="Insira seu E-mail..." required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="login-senha" placeholder="Insira sua senha..." required>
+                    </div>
+                    
+                    <button type="submit" class="auth-button">Entrar</button>
+                </form>
+                
+                <div class="switch-form">
+                    <p>ou</p>
+                    <button id="go-to-register" class="link-button">Cadastre-se</button>
+                </div>
+            </div>
+
+            <!-- Formulário pro cadastro -->
+            <div id="register-form" class="form-container">
+                <form id="form-register-action">
+                    <div class="input-group">
+                        <input type="text" id="reg-nome" placeholder="Insira seu Nome..." required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="reg-email" placeholder="Insira seu E-mail..." required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="reg-senha" placeholder="Insira sua senha..." required>
+                    </div>
+                    
+                    <button type="submit" class="auth-button">Criar Conta</button>
+                </form>
+                
+                <div class="switch-form">
+                    <p>ou</p>
+                    <button id="go-to-login" class="link-button">Já tenho conta (Login)</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <script src="/javascript/java.js"></script>
+</body>
+</html>

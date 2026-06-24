@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #FFE9D5;
+}
+
+body {
+    background-color: #53191E; 
+    color: #FFFFFF;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D4A34F; 
+    padding: 15px 5%;
+    height: 70px;
+}
+
+.navbar .logo img {
+    height: 50px; 
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #53191E; 
+}
+
+.banner {
+    position: relative;
+    height: 500px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 60%, #53191E 100%), 
+                url('/img/funcionario.png') no-repeat center center;
+    background-size: cover;
+}
+
+.banner-content {
+    z-index: 2; 
+}
+
+.alquimia-logo {
+    max-width: 250px;
+    margin-bottom: 15px;
+}
+
+.slogan {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); 
+}
+
+.content-section {
+    padding: 40px 5%;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+.carousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+.produto-grid {
+    display: flex;
+    gap: 30px; 
+    overflow-x: scroll; 
+    padding-bottom: 15px;
+    scroll-snap-type: x mandatory; 
+    scrollbar-width: none; 
+}
+
+.produto-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.produto-card {
+    flex: 0 0 calc(33.333% - 20px); 
+    min-width: 280px; 
+    text-align: center;
+    scroll-snap-align: start; 
+}
+
+.card-imagem {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    border-radius: 4px; 
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+    object-fit: cover; 
+}
+
+.produto-card:hover .card-imagem {
+    transform: scale(1.03);
+}
+
+.card-title, .card-texto {
+    font-size: 1.2rem;
+    font-weight: normal;
+    color: #FFE9D5;
+}
+
+.link-card {
+    text-decoration: none;
+    display: block; 
+}
+
+@media (max-width: 900px) {
+    .produto-card {
+        flex: 0 0 calc(50% - 15px); 
+    }
+}
+
+@media (max-width: 600px) {
+    .produto-card {
+        flex: 0 0 100%; 
+    }
+}

@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D4A34F; 
+    padding: 15px 5%;
+    height: 70px;
+}
+
+.navbar .logo img {
+    height: 50px; 
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.nav-links a.ativado {
+    border-bottom: 2px solid #FFFFFF; 
+}
+
+.contact-section {
+    background: url('/img/funcionario.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: calc(100vh - 70px);
+}
+
+.contact-overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+}
+
+.alquimia-logo {
+    width: 130px;
+    margin-bottom: 15px;
+}
+
+.titulo {
+    color: #FFFFFF;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.info {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.form-card {
+    background-color: #000000;
+    padding: 30px;
+    border-radius: 4px;
+}
+
+.titulo-form {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    background-color: #222222;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.input-group textarea {
+    width: 100%;
+    background-color: #F4EAE1; 
+    border: none;
+    color: #333333; 
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    outline: none;
+    resize: none; 
+}
+
+.env-botao {
+    width: 60%;
+    background-color: #D4A34F;
+    border: none;
+    height: 40px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 10px;
+    color: #000000; 
+    font-size: 1rem;
+    font-weight: bold;
+}

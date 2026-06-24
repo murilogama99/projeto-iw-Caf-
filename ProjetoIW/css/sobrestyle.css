@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D4A34F;
+    padding: 15px 5%;
+    height: 70px;
+}
+
+.navbar .logo img {
+    height: 50px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid #FFFFFF; 
+}
+
+.about-section {
+    background: url('/img/cenario.png') no-repeat center center;
+    background-size: cover;
+    height: calc(100vh - 70px); 
+}
+
+.about-overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.about-content {
+    max-width: 700px; 
+    text-align: center;
+}
+
+.about-logo {
+    width: 150px;
+    margin-bottom: 30px;
+}
+
+.about-text {
+    color: #FFE9D5;
+    font-size: 1.25rem;
+    line-height: 1.6;
+}
